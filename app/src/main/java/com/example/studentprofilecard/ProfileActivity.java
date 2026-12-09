@@ -59,6 +59,7 @@ public class ProfileActivity extends AppCompatActivity {
 
         btnBack.setOnClickListener(v -> finish());
     }
+    // notification screen layout
 
     // Starts an Intent, or shows a message if no app can handle it
     private void startSafely(Intent intent) {
